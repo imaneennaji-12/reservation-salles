@@ -1,7 +1,12 @@
+-- Base de données du projet : gestion des réservations de salles
+DROP DATABASE IF EXISTS ReservationDB;
+CREATE DATABASE ReservationDB;
+
+-- Utilisateur utilisé par l'application (sans mot de passe)
 CREATE USER IF NOT EXISTS 'projetds'@'localhost' IDENTIFIED BY '';
 GRANT ALL PRIVILEGES ON ReservationDB.* TO 'projetds'@'localhost';
 FLUSH PRIVILEGES;
-CREATE DATABASE IF NOT EXISTS ReservationDB;
+
 USE ReservationDB;
 
 CREATE TABLE utilisateur (
@@ -9,7 +14,7 @@ CREATE TABLE utilisateur (
   nom VARCHAR(100) NOT NULL,
   email VARCHAR(100) NOT NULL UNIQUE,
   motDePasse VARCHAR(100) NOT NULL,
-  role VARCHAR(20) NOT NULL          -- 'ADMIN' ou 'USER'
+  role VARCHAR(20) NOT NULL
 );
 
 CREATE TABLE salle (
