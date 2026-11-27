@@ -19,3 +19,11 @@ COMPTES DE TEST (champs de connexion pré-remplis) :
    karim@ensa.ma / 1234       (USER)
 
 FICHIERS GÉNÉRÉS : logs.txt (journal), reservations.csv (export), reservations.dat (sauvegarde sérialisée)
+SOUS WINDOWS :
+1. Base de données (une seule fois, avec le mot de passe root du prof) :
+      mysql -u root -p < sql\reservationdb.sql
+   ou dans MySQL Workbench : File > Open SQL Script > sql\reservationdb.sql > exécuter (éclair)
+2. Double-cliquer sur run_server.bat (laisser la fenêtre ouverte)
+3. Double-cliquer sur run_client.bat (autant de fois que de clients)
+Si le pare-feu Windows demande l'autorisation pour Java, cliquer sur « Autoriser ».
+Le programme utilise ensuite l'utilisateur MySQL "projetds" sans mot de passe.
