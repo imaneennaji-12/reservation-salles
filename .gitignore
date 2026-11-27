@@ -1,0 +1,4 @@
+bin/
+manifest.txt
+*.class
+.vscode/

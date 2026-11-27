@@ -1,0 +1,52 @@
+2026-11-27 11:52:40 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 11:52:40 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 11:56:39 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 11:56:39 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 11:56:39 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 11:57:29 | anonyme | LOGIN | ECHEC - Email ou mot de passe incorrect
+2026-11-27 12:00:10 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:00:10 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:00:10 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:01:37 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:01:38 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:01:38 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:02:23 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:02:23 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:02:23 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:02:23 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:02:35 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:02:47 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:03:30 | imane@ensa.ma | ANNULER_RESERVATION | SUCCES - Réservation annulée
+2026-11-27 12:03:31 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:03:43 | imane@ensa.ma | SUPPRIMER_RESERVATION | SUCCES - Réservation supprimée
+2026-11-27 12:03:44 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:03:47 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:04:04 | imane@ensa.ma | AJOUTER_RESERVATION | SUCCES - Réservation ajoutée
+2026-11-27 12:04:06 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:11:57 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:11:57 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:11:58 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:11:58 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:11:58 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:17:45 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:17:45 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:17:45 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:17:45 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:17:45 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:18:10 | karim@ensa.ma | LOGIN | SUCCES - Bienvenue Karim
+2026-11-27 12:18:10 | karim@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:18:10 | karim@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:18:10 | karim@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:18:10 | karim@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:18:26 | anonyme | LOGIN | ECHEC - Email ou mot de passe incorrect
+2026-11-27 12:18:57 | admin@ensa.ma | LOGIN | SUCCES - Bienvenue Admin
+2026-11-27 12:18:57 | admin@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:18:57 | admin@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:18:57 | admin@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:18:58 | admin@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:18:58 | admin@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:25:18 | imane@ensa.ma | LOGIN | SUCCES - Bienvenue Imane
+2026-11-27 12:25:18 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:25:18 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
+2026-11-27 12:25:18 | imane@ensa.ma | LISTE_SALLES | SUCCES - OK
+2026-11-27 12:25:18 | imane@ensa.ma | LISTE_RESERVATIONS | SUCCES - OK
