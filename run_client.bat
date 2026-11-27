@@ -1,2 +1,1 @@
-@echo off
-java -jar ReservationApp.jar
+java -jar ReservationClient.jar

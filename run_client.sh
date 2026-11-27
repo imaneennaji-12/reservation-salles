@@ -1,3 +1,1 @@
-#!/bin/bash
-#!/bin/bash
-java -jar ReservationApp.jar
+java -jar ReservationClient.jar

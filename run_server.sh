@@ -1,1 +1,1 @@
-java -cp ReservationApp.jar server.ReservationServer
+java -jar ReservationServer.jar
